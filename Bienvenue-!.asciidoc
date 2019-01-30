@@ -7,3 +7,6 @@ $x = 1$
 $E = mc^2$
 
 $$ μ = \frac{∑i=1n{x}}{n} $$
+
+Let $\text{S}_1(N) = \sum_{p=1}^N \text{E}(p)$
+
